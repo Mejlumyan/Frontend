@@ -1,0 +1,45 @@
+.app {
+    max-width: 600px;
+    margin: 20px auto;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.add-todo input {
+    padding: 8px;
+    margin-right: 8px;
+    width: 60%;
+}
+
+.add-todo button {
+    padding: 8px 16px;
+}
+
+.error {
+    color: red;
+}
+
+.todo-list {
+    margin-top: 20px;
+}
+
+.todo-item {
+    background: indianred;
+    padding: 15px;
+    margin: 10px 0;
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.todo-item.completed h3 {
+    text-decoration: line-through;
+}
+
+.todo-item .buttons button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}

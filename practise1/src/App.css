@@ -1,0 +1,32 @@
+body {
+  color: #ffffff;
+}
+
+.list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.list img{
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.list button{
+  display:block;
+  margin: 10px;
+  background-color: purple;
+}
+
+table, tr, td,th{
+  border: 1px solid gray;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 900px;
+  color: white
+}
